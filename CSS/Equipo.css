@@ -3,7 +3,7 @@ body {
 }
 
 .ParteSuperior {
-    background-image: url('Background img.jpeg');
+    background-image: url('../Imagenes/Background\ img.jpeg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
