@@ -4,45 +4,181 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contactanos</title>
-    <link rel="stylesheet" href="../COMPONENTS/Header.css">
-    <link rel="stylesheet" href="../COMPONENTS/Footer.css">
-    <link rel="stylesheet" href="../CSS/Main.css">
-    <link rel="stylesheet" href="../CSS/Contactanos.css">
+    <link rel="stylesheet" href="/CSS/Main.css">
+    <link rel="stylesheet" href="/CSS/Contactanos.css">
 </head>
-<body>
+<body data-page="contactanos">
   <div id="header"></div>
-    <div class = "imagenTexto">
-        <img class = "imagenNosotros" src="../Imagenes/contactanos.png" alt="Contactanos">
-        <p class = "tituloImagen">Contactanos</p>
-        <p class = "textoImagen">Consultancy is a highly experienced and specialized aviation<br>consulting firm,with offices in New York, Dublin, London,<br>Dubai, HongKong, Beijing, Singapore and Tokyo.<br>We bring deep domain expertise and hands-on collaboration<br>to clients across commercial, financial and technical disciplines. </p>
-    </div>
+<section class="imagenTexto">
+    <img class="imagenNosotros" src="../Imagenes/contactanos.png" alt="Contactanos">
 
-    <div class = "contenidoContactanos">
-        <div class = "contenidoIzquierda">
-            <div class = "lineaAmarillaIzquierda"></div>
-            <p class = "tituloContenidoIzquierda">Conoce nuestra presencia</p>
-            <p class = "textoContenidoIzquierda">global y animate</p>
-            <img class = "imagenMapa" src="../Imagenes/mapa.png" alt="Mapa">
-            <div class = "BloqueInformacion">
-                <p class = "textoCiudad">Bogota D.C.</p>
-                <p class = "textoDireccion">Cl. 64H #81A-82</p>
-                <p class = "textoCorreo">robert.quiroga@sharpsolutions.online</p>
+    <p 
+        class="tituloImagen"
+        data-es="Contáctanos"
+        data-en="Contact Us"
+    >
+        Contáctanos
+    </p>
+
+    <p 
+        class="textoImagen"
+        data-es="Somos una firma de consultoría altamente especializada en aviación, con presencia global. Aportamos experiencia profunda y colaboración práctica a nuestros clientes."
+        data-en="We are a highly specialized aviation consulting firm with global presence. We bring deep expertise and hands-on collaboration to our clients."
+    >
+        Somos una firma de consultoría altamente especializada en aviación, con presencia global.
+    </p>
+</section>
+
+<!-- CONTACT PAGE -->
+<div id="contact-page" class="page active">
+<section class="contact-section">
+<div class="container">
+<div class="contact-grid">
+
+<!-- FORMULARIO -->
+<div class="contact-form-wrapper">
+    <h2 data-es="Envíenos un mensaje" data-en="Send Us a Message">
+        Envíenos un mensaje
+    </h2>
+
+    <form id="contactForm" class="contact-form">
+
+        <div class="form-group">
+            <label>
+                <span data-es="Nombre completo" data-en="Full Name">Nombre completo</span> *
+            </label>
+            <input type="text" required
+                data-es-placeholder="Juan Pérez"
+                data-en-placeholder="John Smith"
+                placeholder="Juan Pérez">
+        </div>
+
+        <div class="form-group">
+            <label>
+                <span data-es="Correo electrónico" data-en="Email Address">Correo electrónico</span> *
+            </label>
+            <input type="email" required
+                data-es-placeholder="juan@empresa.com"
+                data-en-placeholder="john@company.com"
+                placeholder="juan@empresa.com">
+        </div>
+
+        <div class="form-group">
+            <label>
+                <span data-es="Teléfono" data-en="Phone">Teléfono</span>
+            </label>
+            <input type="tel" placeholder="+57 300 123 4567">
+        </div>
+
+        <div class="form-group">
+            <label>
+                <span data-es="Organización" data-en="Organization">Organización</span>
+            </label>
+            <input type="text"
+                data-es-placeholder="Nombre de su empresa" data-en-placeholder="Company name"
+                placeholder="Nombre de su empresa">
+        </div>
+
+        <div class="form-group">
+            <label>
+                <span data-es="Asunto" data-en="Subject">Asunto</span> *
+            </label>
+            <input type="text" required
+                data-es-placeholder="Consultoría en Aviación"
+                data-en-placeholder="Aviation Consulting"
+                placeholder="Consultoría en Aviación">
+        </div>
+
+        <div class="form-group">
+            <label>
+                <span data-es="Mensaje" data-en="Message">Mensaje</span> *
+            </label>
+            <textarea rows="5" required
+                data-es-placeholder="Describa su consulta..."
+                data-en-placeholder="Describe your inquiry...">
+            </textarea>
+        </div>
+        <button type="submit" class="submit-button">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+            <span data-es="Enviar Mensaje" data-en="Send Message">
+                Enviar Mensaje
+            </span>
+        </button>
+    </form>
+</div>
+
+<div class="contact-info-wrapper">
+    <h2 data-es="Información de Contacto" data-en="Contact Information">Información de Contacto</h2>
+                            
+    <div class="contact-info-card">
+         <div class="contact-info-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <div>
+                 <h3 data-es="Ubicación" data-en="Location">Ubicación</h3>
+                 <p>Bogotá, Colombia</p>
+             </div>
+        </div>
+
+        <div class="contact-info-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+            <div>
+                <h3 data-es="Correo Electrónico" data-en="Email">Correo Electrónico</h3>
+                <a href="mailto:info@sharpsolutions.com.co">info@sharpsolutions.com.co</a>
             </div>
         </div>
 
-        <div class = "contenidoDerecha">
-            <div class = "lineaAmarilladerecha"></div>
-            <p class = "tituloContenidoDerecha">Danos tu informacion y contactanos</p>
-            <input type = "text" placeholder="Nombre" class = "cuadro">
-            <input type = "text" placeholder="Email" class = "cuadro">
-            <input type = "text" placeholder="Organización" class = "cuadro">
-            <input type = "text" placeholder="Telefóno" class = "cuadro">
-            <textarea placeholder="Mensaje" class = "cuadroMensaje"></textarea>
-            <button class = "botonEnviar">Enviar</button>
+         <div class="contact-info-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            <div>
+                <h3 data-es="Teléfono" data-en="Phone">Teléfono</h3>
+                <p>+57 (350) 270 5967</p>
+            </div>
+        </div>
+
+        <div class="contact-info-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+            <div>
+                <h3>WhatsApp</h3>
+                <p class="mb-3">+57 350 270 5967</p>
+                <a href="https://wa.me/573502705967" target="_blank" class="whatsapp-button">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                    </svg>
+                    <span data-es="Contactar por WhatsApp" data-en="Contact via WhatsApp">Contactar por WhatsApp</span>
+                </a>
+            </div>
         </div>
     </div>
-    <div id="footer"></div>
-
-    <script src="../JS/Main.js"></script>
+    <div class="hours-card">
+        <h3 data-es="Horario de Atención" data-en="Business Hours">Horario de Atención</h3>
+        <p data-es="Lunes a Viernes: 8:00 AM - 6:00 PM" data-en="Monday to Friday: 8:00 AM - 6:00 PM">Lunes a Viernes: 8:00 AM - 6:00 PM</p>
+    </div>
+    <div class="map-placeholder">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.4839495980914!2d-74.11209882502084!3d4.685633995289329!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9b684d9bef8b%3A0x3c6af20cd609f09a!2zQ2wuIDY0aCAjIDgxQS04MiwgRW5nYXRpdsOhLCBCb2dvdMOhLCBELkMuLCBCb2dvdMOhLCBCb2dvdMOhLCBELkMu!5e0!3m2!1ses-419!2sco!4v1770675252361!5m2!1ses-419!2sco"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+        </iframe>
+    </div>
+ </div>
+ </section>
+ </div>
+<div id="footer"></div>
+<script src="../JS/Main.js"></script>
 </body>
 </html>

@@ -1,0 +1,296 @@
+/*Reset CSS */
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    font: inherit;
+    vertical-align: baseline;
+}
+
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+    display: block;
+}
+
+ol, ul {
+    list-style: none;
+}
+
+blockquote, q {
+    quotes: none;
+}
+
+blockquote:before, blockquote:after,
+q:before, q:after {
+    content: '';
+}
+
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+/* Variables globlales */
+:root {
+    --gold: #7C7200;
+    --white: #ffffff;
+    --color-negro: #000000;
+    --color-blanco: #ffffff;
+    --color-primario: #7C7200;
+    --gray-200: #e5e7eb;
+    --gray-300: #d1d5db;
+    --gray-500: #6b7280;
+    --gray-700: #374151;
+
+    --font-principal: Arial, sans-serif;
+}
+
+
+/* Estilos globlales */
+body {
+    font-family: var(--font-principal);
+    line-height: 1;
+    width: 100%;
+    height: auto;
+    padding-top: 80px;
+}
+
+/* Header Navegador*/
+/* NAVIGATION */
+#navigation {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: var(--white);
+    border-bottom: 1px solid var(--gray-200);
+    z-index: 1000;
+}
+
+/* CONTAINER */
+.nav-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 80px;
+}
+
+/* LOGO */
+.logo-button {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 0;
+    transition: opacity 0.2s;
+}
+
+.logo-button:hover {
+    opacity: 0.85;
+}
+
+.logo-image {
+    height: 48px;
+    width: auto;
+    display: block;
+}
+
+/* NAV LINKS */
+.nav-link {
+    position: relative;
+    text-decoration: none;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--gray-700);
+    padding-bottom: 10px;
+    gap: 10rem;
+}
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 2px;
+    background-color: var(--gold);
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--gold);
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 100%;
+}
+
+
+/* LANGUAGE TOGGLE */
+.language-toggle {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+
+    margin-left: 1rem;
+    padding-left: 1rem;
+    border-left: 1px solid var(--gray-300);
+}
+
+.globe-icon {
+    color: var(--gray-500);
+}
+
+.language-toggle button {
+    background: none;
+    border: none;
+    cursor: pointer;
+
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--gray-700);
+
+    transition: color 0.2s;
+}
+
+.language-toggle button:hover {
+    color: var(--gold);
+}
+
+/* LANGUAGE TOGGLE */
+.language-toggle {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+
+    margin-left: 1rem;
+    padding-left: 1rem;
+    border-left: 1px solid var(--gray-300);
+}
+
+.globe-icon {
+    color: var(--gray-500);
+}
+
+.language-toggle button {
+    background: none;
+    border: none;
+    cursor: pointer;
+
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--gray-700);
+
+    transition: color 0.2s;
+}
+
+.language-toggle button:hover {
+    color: var(--gold);
+}
+
+/* Footer */
+.contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: var(--color-negro);
+    color: var(--color-blanco);
+    height: 250px;
+}
+
+.seccionIzquierda {
+    margin-left: 3%;
+
+}
+
+.logoFooter {
+    width: 150px;
+    height: auto;
+}
+
+.fraseCorta {
+    font-size: 14px;
+    margin-top: 10px;
+    max-width: 300px;
+    line-height: 1.1;
+}
+
+.seccionDerecha {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: auto;
+    position: relative;
+    padding-left: 50px;
+    margin-right: 10%;
+}
+
+.seccionDerecha::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    height: 210px;
+    width: 5px;
+    background-color: var(--color-primario);
+}
+
+.tituloEmpresa {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.link {
+    color: var(--color-blanco);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.link:hover {
+    color: var(--color-primario);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .rectangulo_superiorCentral_pestanas {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+
+    .rectangulo_superiorCentral_pestanas_menu {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+
+    .contenedor {
+        flex-direction: column;
+        height: auto;
+        gap: 20px;
+    }
+
+    .seccionDerecha {
+        margin-right: 0;
+        padding-left: 20px;
+    }
+}

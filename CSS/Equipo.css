@@ -2,17 +2,39 @@ body {
     font-family: 'Almarai', sans-serif;
 }
 
-.ParteSuperior {
-    background-image: url('../Imagenes/Background\ img.jpeg');
+.equipo-hero {
+    height: 70vh;
+    background-image: url("../Imagenes/Background img.jpeg");
     background-size: cover;
     background-position: center;
-    background-repeat: no-repeat;
-    height: 700px;
+    position: relative;
     display: flex;
     align-items: center;
+    padding-left: 60px;
+}
+
+.equipo-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.55);
+}
+
+.equipo-hero-content {
     position: relative;
-    border-bottom: 3px solid #7c7200;
-    margin-bottom: 50px;
+    max-width: 600px;
+    font-family: 'Almarai', sans-serif;
+}
+
+.equipo-hero-content h1 {
+    font-size: 3rem;
+    font-weight: 300;
+    margin-bottom: 20px;
+}
+
+.equipo-hero-content p {
+    font-size: 1.4rem;
+    font-weight: 300;
+    line-height: 1.4;
 }
 
 /* texto de la parte superior */

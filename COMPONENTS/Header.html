@@ -1,29 +1,73 @@
-<!DOCTYPE html>
-<html lang="en">
+<header>
+    <nav id="navigation">
+        <div class="nav-container">
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../CSS/Header.css" />
+            <!-- LOGO -->
+            <button class="logo-button" onclick="window.location.href='Inicio.html'">
+                <img 
+                    src="../Imagenes/logo.webp" 
+                    alt="Logo Sharp Solutions"
+                    class="logo-image"
+                />
+            </button>
 
-</head>
-    <header class="header">
-        <div class="cuadrado_superiorIzquierda_logo">
-            <img src="../Imagenes/logo.webp" alt="Logo de Sharp Solutions">
+            <!-- LINKS -->
+            <div class="nav-links">
+                <a 
+                    class="nav-link" 
+                    href="Inicio.html" 
+                    data-page="inicio"
+                    data-es="Inicio" 
+                    data-en="Home"
+                >Inicio</a>
+
+                <a 
+                    class="nav-link" 
+                    href="Nosotros.html" 
+                    data-page="nosotros"
+                    data-es="Nosotros" 
+                    data-en="About Us"
+                >Nosotros</a>
+
+                <a 
+                    class="nav-link" 
+                    href="Equipo.html" 
+                    data-page="equipo"
+                    data-es="Equipo" 
+                    data-en="Team"
+                >Equipo</a>
+
+                <a 
+                    class="nav-link" 
+                    href="Experiencia.html" 
+                    data-page="experiencia"
+                    data-es="Experiencia" 
+                    data-en="Experience"
+                >Experiencia</a>
+
+                <a 
+                    class="nav-link" 
+                    href="Contactanos.html" 
+                    data-page="contactanos"
+                    data-es="Contáctanos" 
+                    data-en="Contact"
+                >Contáctanos</a>
+            </div>
+
+            <!-- LANGUAGE -->
+            <div class="language-toggle">
+                <svg class="globe-icon" width="16" height="16" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                    <path d="M12 2a15.3 15.3 0 0 1 4 10 
+                             15.3 15.3 0 0 1-4 10 
+                             15.3 15.3 0 0 1-4-10 
+                             15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+                <button onclick="toggleLanguage()" id="langButton">ES</button>
+            </div>
+
         </div>
-        <div class="rectangulo_superiorCentral_pestanas">
-            <!-- aca van todos todas las pestanas clickeables del header -->
-            <nav class="rectangulo_superiorCentral_pestanas_menu">
-                <a href="#"><span>Nosotros</span></a>
-                <a href="#"><span>Equipo</span></a>
-                <a href="#"><span>Experiencia</span></a>
-                <a href="#"><span>Contactanos</span></a>
-                <a href="#"><span>Español</span></a>
-            </nav>
-        </div>
-    </header>
-    <div class="Practica-cuadrado">
-
-    </div>
-
-</html>
+    </nav>
+</header>
